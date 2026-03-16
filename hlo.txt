@@ -1,2 +1,7 @@
 hi
+<<<<<<< HEAD
 wud
+=======
+hlo
+>>>>>>> feature1
+bye
